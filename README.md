@@ -70,11 +70,11 @@ Website for a balloon décor and event styling company in Pakistan, with booking
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://mehboobalam.vercel.app/work/savr"><img src="assets/projects/savr.jpg" width="100%" alt="Screens of Savr"></a>
-<h3>Savr</h3>
-Tracks income, spending and savings goals across accounts, with a dashboard and reports.<br><br>
-<sub>Next.js, MongoDB, Recharts, Framer Motion</sub><br><br>
-<a href="https://github.com/apsdeveloper461/savr"><b>Code</b></a> &nbsp; <a href="https://mehboobalam.vercel.app/work/savr"><b>Details</b></a>
+<a href="https://mehboobalam.vercel.app/work/spend-savvy"><img src="assets/projects/spend-savvy.jpg" width="100%" alt="Screens of SpendSavvy"></a>
+<h3>SpendSavvy</h3>
+Dashboard interface for personal spending, with sortable tables and charts.<br><br>
+<sub>Next.js, TanStack Table, Recharts, dnd kit</sub><br><br>
+<a href="https://github.com/apsdeveloper461/spend-savvy"><b>Code</b></a> &nbsp; <a href="https://mehboobalam.vercel.app/work/spend-savvy"><b>Details</b></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://mehboobalam.vercel.app/work/prodexa"><img src="assets/projects/prodexa.jpg" width="100%" alt="Screens of Prodexa"></a>
@@ -90,9 +90,10 @@ Projects, time tracking and client updates for freelancers, in one workspace.<br
 
 | Project | What it does | Links |
 | :-- | :-- | :-- |
-| [**Adorners Events**](https://mehboobalam.vercel.app/work/adorners-events) | An event company's bookings, customer ledger and stock<br><sub>React, Express, MongoDB</sub> | [Live](https://adorner.vercel.app)<br>[Code](https://github.com/apsdeveloper461/adorners-event-management-system) |
+| [**Adorners Events**](https://mehboobalam.vercel.app/work/adorners-events) | An event company's bookings, customer ledger and stock<br><sub>React, Express, MongoDB</sub> | [Live](https://adorner.vercel.app) |
 | [**FYP Flow**](https://mehboobalam.vercel.app/work/fyp-flow) | Final year projects, from first submission to final grade<br><sub>Next.js, React</sub> | [Live](https://fyp-flow.vercel.app)<br>[Code](https://github.com/apsdeveloper461/fyp-flow-frontend) |
 | [**FlowLedger**](https://mehboobalam.vercel.app/work/flowledger) | Wallets, transfers and categories in one finance tracker (early build)<br><sub>Next.js, NestJS, TypeORM, Turborepo</sub> | [Code](https://github.com/apsdeveloper461/FlowLedger) |
+| [**Savr**](https://mehboobalam.vercel.app/work/savr) | Income, spending and savings goals across accounts<br><sub>Next.js, MongoDB, Recharts</sub> | [Code](https://github.com/apsdeveloper461/savr) |
 | [**Pharmacy POS**](https://mehboobalam.vercel.app/work/pharmacy-pos) | Billing, stock and QR codes for a pharmacy counter<br><sub>C#, WPF, SQL Server</sub> | [Code](https://github.com/apsdeveloper461/Pharamacy-POS) |
 | [**WorkSphere**](https://mehboobalam.vercel.app/work/worksphere) | Project management for small companies, on Windows<br><sub>C#, Windows Forms, WCF</sub> | [Code](https://github.com/apsdeveloper461/WorkSphere) |
 | [**Distributed matrix multiplication**](https://mehboobalam.vercel.app/work/mpi-matrix) | One large matrix job split across four machines<br><sub>Python, MPI</sub> | [Code](https://github.com/apsdeveloper461/MPI-PDC-Project) |
@@ -128,25 +129,16 @@ All 59 projects, with screens and details, are on [my portfolio](https://mehboob
   <img src="assets/tools-light-wide.svg" width="100%" alt="The frameworks, libraries and databases I use most often">
 </picture>
 
-<br>
-
-| Layer | Tools |
-| :-- | :-- |
-| **Interface** | React, Next.js, React Native, TypeScript, Tailwind CSS, Framer Motion, Konva |
-| **API** | Node.js, Express, NestJS, REST, Socket.io, Swagger, Python, Flask |
-| **Data** | PostgreSQL, MongoDB, MySQL, Firebase, Supabase |
-| **Services** | OpenAI, Gemini, Stripe, Braintree, QuickBooks, Persona, HubSpot, AWS, Docker, CI/CD |
+I also work with Stripe, Braintree, QuickBooks and Persona for payments, accounting and identity checks, OpenAI and Gemini for AI features, and AWS, Docker and CI/CD for deployment.
 
 ## Experience
 
-| When | Role | Where |
-| :-- | :-- | :-- |
-| May 2026 to now | Full Stack Engineer | Rank Orbit Dev |
-| Sep 2026 to now | Director of Technical Operations | ACM UET New Campus |
-| Dec 2024 to Apr 2026 | Junior, then Associate Software Engineer | Xavinex |
-| Mar 2025 to Feb 2026 | Web Development Co-lead | GDSC |
-| Jun to Jul 2024 | MERN Stack Developer, internship | YoungDev |
-| 2023 to 2027 | BS Software Engineering | UET Lahore |
+- **Full Stack Engineer**, Rank Orbit Dev, May 2026 to now
+- **Director of Technical Operations**, ACM UET New Campus, Sep 2026 to now
+- **Junior, then Associate Software Engineer**, Xavinex, Dec 2024 to Apr 2026
+- **Web Development Co-lead**, GDSC, Mar 2025 to Feb 2026
+- **MERN Stack Developer, internship**, YoungDev, Jun to Jul 2024
+- **BS Software Engineering**, UET Lahore, 2023 to 2027
 
 ## Get in touch
 
