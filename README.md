@@ -1,9 +1,11 @@
-<a href="https://mehboobalam.vercel.app"><picture>
+<a href="https://mehboobalam.vercel.app">
+<picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-phone.svg">
   <source media="(max-width: 600px)" srcset="assets/banner-light-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-wide.svg">
   <img src="assets/banner-light-wide.svg" width="100%" alt="Mehboob Alam builds every layer. Full-stack AI engineer in Lahore.">
-</picture></a>
+</picture>
+</a>
 
 <p align="center">
   <a href="https://mehboobalam.vercel.app"><b>Portfolio</b></a>&nbsp;&nbsp;&nbsp;&nbsp;
