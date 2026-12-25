@@ -45,20 +45,36 @@ Photograph a whiteboard sketch and get a web page you can edit. Built with Team 
 <a href="https://chalkscriptai.vercel.app"><b>Live</b></a> &nbsp; <a href="https://github.com/apsdeveloper461/HacktoberFest2k26-Team-404"><b>Code</b></a> &nbsp; <a href="https://mehboobalam.vercel.app/work/chalkscript-ai"><b>Details</b></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://mehboobalam.vercel.app/work/caption-crafter"><img src="assets/projects/caption-crafter.jpg" width="100%" alt="Screens of Caption Crafter"></a>
-<h3>Caption Crafter</h3>
-Writes social captions and hashtags in the tone each platform wants, with a free daily allowance.<br><br>
-<sub>Next.js, Express, Firebase, Gemini</sub><br><br>
-<a href="https://captions-crafter.vercel.app"><b>Live</b></a> &nbsp; <a href="https://github.com/apsdeveloper461/caption-crafter"><b>Code</b></a> &nbsp; <a href="https://mehboobalam.vercel.app/work/caption-crafter"><b>Details</b></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://mehboobalam.vercel.app/work/feastpop"><img src="assets/projects/feastpop.jpg" width="100%" alt="Screens of FeastPop"></a>
 <h3>FeastPop</h3>
 Finds food trucks, pop-ups and farmers markets, and signs up the people who run them.<br><br>
 <sub>Next.js, NestJS, TypeScript, PostgreSQL</sub><br><br>
 <a href="https://feastpop-taupe.vercel.app"><b>Live</b></a> &nbsp; <a href="https://mehboobalam.vercel.app/work/feastpop"><b>Details</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://mehboobalam.vercel.app/work/rasulsa"><img src="assets/projects/rasulsa.jpg" width="100%" alt="Screens of Rasulsa"></a>
+<h3>Rasulsa</h3>
+A fashion store with a members-only collection behind an approval step, and an admin for products and customers.<br><br>
+<sub>Next.js, Express, PostgreSQL, Prisma</sub><br><br>
+<a href="https://rasulsa.vercel.app"><b>Live</b></a> &nbsp; <a href="https://mehboobalam.vercel.app/work/rasulsa"><b>Details</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://mehboobalam.vercel.app/work/the-adorners-website"><img src="assets/projects/the-adorners-website.jpg" width="100%" alt="Screens of The Adorners"></a>
+<h3>The Adorners</h3>
+Website for a balloon décor and event styling company in Pakistan, with booking requests sent by email.<br><br>
+<sub>Next.js, Tailwind CSS, Framer Motion, Zod</sub><br><br>
+<a href="https://theadorners-test-deploy.vercel.app"><b>Live</b></a> &nbsp; <a href="https://mehboobalam.vercel.app/work/the-adorners-website"><b>Details</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://mehboobalam.vercel.app/work/savr"><img src="assets/projects/savr.jpg" width="100%" alt="Screens of Savr"></a>
+<h3>Savr</h3>
+Tracks income, spending and savings goals across accounts, with a dashboard and reports.<br><br>
+<sub>Next.js, MongoDB, Recharts, Framer Motion</sub><br><br>
+<a href="https://github.com/apsdeveloper461/savr"><b>Code</b></a> &nbsp; <a href="https://mehboobalam.vercel.app/work/savr"><b>Details</b></a>
 </td>
 <td width="50%" valign="top">
 <a href="https://mehboobalam.vercel.app/work/prodexa"><img src="assets/projects/prodexa.jpg" width="100%" alt="Screens of Prodexa"></a>
@@ -68,33 +84,15 @@ Projects, time tracking and client updates for freelancers, in one workspace.<br
 <a href="https://pro-dexa.vercel.app"><b>Live</b></a> &nbsp; <a href="https://github.com/apsdeveloper461/prodexa"><b>Code</b></a> &nbsp; <a href="https://mehboobalam.vercel.app/work/prodexa"><b>Details</b></a>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://mehboobalam.vercel.app/work/uet-routes"><img src="assets/projects/uet-routes.jpg" width="100%" alt="Screens of UET Routes"></a>
-<h3>UET Routes</h3>
-Live bus tracking for students, drivers and admins at UET Lahore.<br><br>
-<sub>React, Express, MongoDB, Socket.io, Leaflet</sub><br><br>
-<a href="https://uet-rms-final.vercel.app"><b>Live</b></a> &nbsp; <a href="https://github.com/apsdeveloper461/uet-rms-final"><b>Code</b></a> &nbsp; <a href="https://mehboobalam.vercel.app/work/uet-routes"><b>Details</b></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://mehboobalam.vercel.app/work/noxvote"><img src="assets/projects/noxvote.jpg" width="100%" alt="Screens of NoxVote"></a>
-<h3>NoxVote</h3>
-Anonymous voting on a custom blockchain, with no admin who can change the result.<br><br>
-<sub>React, Python, Flask, Firebase</sub><br><br>
-<a href="https://github.com/mabdullahferoz/NoxVote-Frontend"><b>Code</b></a> &nbsp; <a href="https://mehboobalam.vercel.app/work/noxvote"><b>Details</b></a>
-</td>
-</tr>
 </table>
 
 ### More projects
 
 | Project | What it does | Links |
 | :-- | :-- | :-- |
-| [**Rasulsa**](https://mehboobalam.vercel.app/work/rasulsa) | Fashion store with a members-only collection<br><sub>Next.js, Express, PostgreSQL, Prisma</sub> | [Live](https://rasulsa.vercel.app) |
 | [**Adorners Events**](https://mehboobalam.vercel.app/work/adorners-events) | An event company's bookings, customer ledger and stock<br><sub>React, Express, MongoDB</sub> | [Live](https://adorner.vercel.app)<br>[Code](https://github.com/apsdeveloper461/adorners-event-management-system) |
 | [**FYP Flow**](https://mehboobalam.vercel.app/work/fyp-flow) | Final year projects, from first submission to final grade<br><sub>Next.js, React</sub> | [Live](https://fyp-flow.vercel.app)<br>[Code](https://github.com/apsdeveloper461/fyp-flow-frontend) |
 | [**FlowLedger**](https://mehboobalam.vercel.app/work/flowledger) | Wallets, transfers and categories in one finance tracker (early build)<br><sub>Next.js, NestJS, TypeORM, Turborepo</sub> | [Code](https://github.com/apsdeveloper461/FlowLedger) |
-| [**Savr**](https://mehboobalam.vercel.app/work/savr) | Income, spending and savings goals across accounts<br><sub>Next.js, MongoDB, Recharts</sub> | [Code](https://github.com/apsdeveloper461/savr) |
 | [**Pharmacy POS**](https://mehboobalam.vercel.app/work/pharmacy-pos) | Billing, stock and QR codes for a pharmacy counter<br><sub>C#, WPF, SQL Server</sub> | [Code](https://github.com/apsdeveloper461/Pharamacy-POS) |
 | [**WorkSphere**](https://mehboobalam.vercel.app/work/worksphere) | Project management for small companies, on Windows<br><sub>C#, Windows Forms, WCF</sub> | [Code](https://github.com/apsdeveloper461/WorkSphere) |
 | [**Distributed matrix multiplication**](https://mehboobalam.vercel.app/work/mpi-matrix) | One large matrix job split across four machines<br><sub>Python, MPI</sub> | [Code](https://github.com/apsdeveloper461/MPI-PDC-Project) |
